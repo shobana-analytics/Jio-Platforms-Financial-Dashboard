@@ -48,3 +48,7 @@ Through this project, I gained practical experience in data preparation, DAX cal
 ## Disclaimer
 
 This is an independent learning and portfolio project. The financial figures and dataset are subject to verification against official company annual reports. This project is not an official publication or financial statement of Jio Platforms Limited.
+
+## Dashboard Preview
+
+![Jio Platforms Dashboard](Jio_Dashboard_Screenshot.png)
